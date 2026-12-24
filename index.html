@@ -2,50 +2,40 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
-<title>MBTI人格测试200题专业完整版</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>MBTI 64题专业精简版</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
-.app{max-width:560px;margin:0 auto;min-height:100vh;background:#fff;position:relative;padding-bottom:92px}
-.topbar{text-align:center;padding:16px 16px 12px;border-bottom:1px solid #eef0f5;position:sticky;top:0;background:#fff;z-index:20}
-.topbar h1{font-size:20px;margin:0 0 6px}
+body{margin:0;background:#f5f7fb;color:#202532;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+.app{max-width:560px;margin:0 auto;min-height:100vh;background:#fff;padding-bottom:88px;position:relative}
+.top{text-align:center;padding:16px 14px 12px;border-bottom:1px solid #eef0f5;position:sticky;top:0;background:#fff;z-index:20}
+.top h1{font-size:20px;margin:0 0 5px}
 .sub{font-size:12px;color:#98a0b0}
-.free{display:inline-block;margin-top:8px;font-size:12px;color:#059669;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:99px;padding:3px 10px;font-weight:600}
-.fb{display:none;margin:12px 14px 0;border:1px solid #c7d2fe;background:linear-gradient(135deg,#eef2ff,#f5f3ff);border-radius:14px;padding:12px 14px;font-size:13px;color:#3730a3}
+.free{display:inline-block;margin-top:7px;font-size:12px;color:#059669;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:99px;padding:3px 10px;font-weight:600}
+.fb{display:none;margin:12px 14px 0;border:1px solid #c7d2fe;background:linear-gradient(135deg,#eef2ff,#f5f3ff);border-radius:14px;padding:12px;font-size:13px;color:#3730a3}
 .fb.show{display:block}
-.fb .row{display:flex;align-items:center;gap:10px}
-.fb .mini{width:56px;height:60px;flex:0 0 56px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;border:1px solid #e0e7ff}
-.fb .mini svg{width:52px;height:56px}
+.fb .row{display:flex;gap:10px;align-items:center}
+.fb .mini{width:54px;height:58px;background:#fff;border:1px solid #e0e7ff;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:0 0 54px;overflow:hidden}
 .fb .btns{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
-.tiny{border:0;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:700;cursor:pointer;background:#4f46e5;color:#fff}
+.tiny{border:0;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:700;background:#4f46e5;color:#fff}
 .tiny.l{background:#fff;color:#4338ca;border:1px solid #c7d2fe}
-.steps{display:flex;justify-content:space-around;padding:14px 8px 10px;border-bottom:1px solid #f0f1f5}
-.step{text-align:center;font-size:12px;color:#8b93a3;flex:1}
-.step .n{font-weight:700;margin-bottom:4px}
-.step.a .n{color:#0ea5e9}
-.step .ic{width:42px;height:42px;margin:0 auto 4px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;background:#f3f7fb}
-.step:nth-child(1) .ic{background:#e0f2fe}
-.step:nth-child(2) .ic{background:#dcfce7}
-.step:nth-child(3) .ic{background:#ede9fe}
-.step .t{color:#4b5563;font-weight:600}
 .pw{padding:12px 18px 0}
 .pi{display:flex;justify-content:space-between;font-size:12px;color:#8b93a3;margin-bottom:6px}
 .bg{height:6px;background:#eef0f5;border-radius:99px;overflow:hidden}
 .bf{height:100%;width:0;background:linear-gradient(90deg,#0ea5e9,#7c3aed);transition:width .2s}
 .qa{padding:24px 20px 10px}
-.qt{font-size:21px;font-weight:700;margin:0 0 22px;line-height:1.5;min-height:64px}
+.qt{font-size:21px;font-weight:700;margin:0 0 20px;line-height:1.5;min-height:64px}
 .or{font-size:17px;color:#333a48;padding:11px 0;display:flex;gap:6px}
 .or b{color:#1f2430}
-.st{text-align:center;color:#8b93a3;font-size:13px;margin:24px 0 14px}
-.scale{display:flex;justify-content:space-between;align-items:center;padding:0 2px}
+.st{text-align:center;color:#8b93a3;font-size:13px;margin:22px 0 14px}
+.scale{display:flex;justify-content:space-between;align-items:center}
 .si{display:flex;flex-direction:column;align-items:center;cursor:pointer;width:58px;user-select:none}
-.ci{border-radius:50%;border-style:solid;background:#fff;transition:.15s}
-.si[data-v="1"] .ci{width:58px;height:58px;border-width:3px;border-color:#0ea5e9}
-.si[data-v="2"] .ci{width:46px;height:46px;border-width:3px;border-color:#38bdf8}
-.si[data-v="3"] .ci{width:36px;height:36px;border-width:3px;border-color:#9ca3af}
-.si[data-v="4"] .ci{width:46px;height:46px;border-width:3px;border-color:#a78bfa}
-.si[data-v="5"] .ci{width:58px;height:58px;border-width:3px;border-color:#7c3aed}
+.ci{border-radius:50%;border:3px solid #fff;background:#fff;transition:.15s}
+.si[data-v="1"] .ci{width:58px;height:58px;border-color:#0ea5e9}
+.si[data-v="2"] .ci{width:46px;height:46px;border-color:#38bdf8}
+.si[data-v="3"] .ci{width:36px;height:36px;border-color:#9ca3af}
+.si[data-v="4"] .ci{width:46px;height:46px;border-color:#a78bfa}
+.si[data-v="5"] .ci{width:58px;height:58px;border-color:#7c3aed}
 .si[data-v="1"].on .ci{background:#0ea5e9;border-color:#0284c7;box-shadow:0 0 0 5px rgba(14,165,233,.16)}
 .si[data-v="2"].on .ci{background:#38bdf8;border-color:#0ea5e9;box-shadow:0 0 0 5px rgba(56,189,248,.16)}
 .si[data-v="3"].on .ci{background:#9ca3af;border-color:#6b7280;box-shadow:0 0 0 5px rgba(156,163,175,.2)}
@@ -58,7 +48,7 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
 .si[data-v="4"].on .lab,.si[data-v="5"].on .lab{color:#6d28d9}
 .ends{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;font-weight:700}
 .ends .a{color:#0ea5e9}.ends .b{color:#7c3aed}
-.tip{margin-top:24px;background:#f8fafc;border-radius:12px;padding:12px 14px;font-size:12px;color:#7b8496;line-height:1.7}
+.tip{margin-top:22px;background:#f8fafc;border-radius:12px;padding:12px 14px;font-size:12px;color:#7b8496;line-height:1.7}
 .bar{position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;background:rgba(255,255,255,.97);border-top:1px solid #eef0f5;padding:10px 14px;display:flex;align-items:center;gap:10px;z-index:30;backdrop-filter:blur(8px)}
 .btn{border:0;border-radius:10px;padding:11px 14px;font-size:14px;font-weight:700;cursor:pointer}
 .btn:disabled{opacity:.4}
@@ -71,7 +61,8 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
 .res.show{display:block}
 .res h2{text-align:center;margin:0 0 4px;font-size:16px;color:#6b7280}
 .ms{display:flex;justify-content:center;margin:6px 0 0}
-.ms svg{width:190px;height:208px}
+.mascot-box{overflow:hidden;position:relative;flex:0 0 auto;border-radius:14px;background:#fff}
+.mascot-box img{position:absolute;left:0;top:0;width:400%;height:auto;max-width:none;display:block;pointer-events:none}
 .tb{text-align:center;font-size:46px;font-weight:800;letter-spacing:2px;background:linear-gradient(90deg,#0284c7,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2}
 .tn{text-align:center;font-size:18px;font-weight:700;margin-bottom:4px}
 .rn{text-align:center;font-size:12px;color:#94a3b8;margin-bottom:14px}
@@ -98,7 +89,7 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
 .duo h3{margin:0 0 10px;font-size:15px;color:#166534}
 .dpair{display:flex;align-items:center;justify-content:center;gap:8px}
 .dperson{text-align:center;width:42%}
-.dperson svg{width:112px;height:122px;display:block;margin:0 auto}
+.dperson .mascot-box{margin:0 auto}
 .dtype{font-size:22px;font-weight:800}
 .dname{font-size:12px;color:#475569}
 .dvs{font-size:15px;font-weight:800;color:#16a34a;background:#dcfce7;border-radius:99px;padding:6px 9px}
@@ -118,32 +109,26 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
 </head>
 <body>
 <div class="app">
-  <div class="topbar">
-    <h1>MBTI人格测试200题专业完整版</h1>
-    <div class="sub">你是I人还是E人呢，具体且实用的性格分析即将呈现</div>
+  <div class="top">
+    <h1>MBTI 64题专业精简版</h1>
+    <div class="sub">去重场景题 · 约5～8分钟 · 16人格小人图版</div>
     <div class="free">完全免费 · 无解锁 · 自动保存 · 可分享双人对比</div>
   </div>
 
   <div class="fb" id="fb">
     <div class="row">
       <div class="mini" id="fmini"></div>
-      <div><b id="fname">朋友</b> 分享了 TA 的结果：<b id="ftype">？？？？</b><div id="ftn" style="font-size:12px;color:#5b21b6"></div></div>
+      <div><b id="fname">朋友</b> 分享了结果：<b id="ftype">？？？？</b><div id="ftn" style="font-size:12px;color:#5b21b6"></div></div>
     </div>
     <div class="btns">
-      <button class="tiny" id="fbStart">我也要测，测完和TA对比</button>
+      <button class="tiny" id="fbStart">我也要测，测完对比</button>
       <button class="tiny l" id="fbView">先看TA的小人</button>
     </div>
   </div>
 
-  <div class="steps">
-    <div class="step a"><div class="n">第1步</div><div class="ic">🧪</div><div class="t">完成测试</div></div>
-    <div class="step"><div class="n" style="color:#16a34a">第2步</div><div class="ic">📊</div><div class="t">免费看结果</div></div>
-    <div class="step"><div class="n" style="color:#7c3aed">第3步</div><div class="ic">🤝</div><div class="t">分享一起玩</div></div>
-  </div>
-
   <div id="qv">
     <div class="pw">
-      <div class="pi"><span id="pl">第 1 / 200 题</span><span id="pr">已答 0 / 200</span></div>
+      <div class="pi"><span id="pl">第 1 / 64 题</span><span id="pr">已答 0 / 64</span></div>
       <div class="bg"><div class="bf" id="bf"></div></div>
     </div>
     <div class="qa">
@@ -159,7 +144,7 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
         <div class="si" data-v="5"><div class="ci"></div><div class="lab">选B ●</div></div>
       </div>
       <div class="ends"><span class="a">越靠左越符合A</span><span class="b">越靠右越符合B</span></div>
-      <div class="tip">作答提示：点圆圈自动下一题；点错用底部「上一题」反悔。同一浏览器同一网址会自动保存上次进度/结果。</div>
+      <div class="tip">提示：点圆圈自动下一题；点错用底部「上一题」反悔。同一浏览器打开会自动恢复上次进度或结果。</div>
     </div>
   </div>
 
@@ -171,7 +156,7 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
     <div class="bh" id="bh">点选后自动下一题</div>
   </div>
 
-  <div class="fnote" id="fn">说明：本测试为MBTI四维偏好自评工具，不是官方量表；结果、小人、合拍度仅供自我探索和娱乐参考。</div>
+  <div class="fnote" id="fn">说明：本测试为MBTI四维偏好场景化自评工具，非官方诊断；结果、小人与合拍度仅供自我探索和娱乐参考。</div>
 </div>
 
 <div class="mask" id="mask">
@@ -188,535 +173,379 @@ body{margin:0;padding:0;background:#f5f7fb;color:#202532;font-family:-apple-syst
 <div class="toast" id="toast"></div>
 
 <script>
+/* ===== 4x4 小人图配置 ===== */
+const MASCOT_IMG = "mascots.png"; // 若上传为 png 改成 mascots.png
+const GRID = {
+  INTJ:[0,0], INTP:[0,1], ENTJ:[0,2], ENTP:[0,3],
+  INFJ:[1,0], INFP:[1,1], ENFJ:[1,2], ENFP:[1,3],
+  ISTJ:[2,0], ISFJ:[2,1], ESTJ:[2,2], ESFJ:[2,3],
+  ISTP:[3,0], ISFP:[3,1], ESTP:[3,2], ESFP:[3,3]
+};
+const CROP_RATIO = 0.77; // 只裁剪每格上方的小人，去掉下方文字
+
+const NICKNAME = {
+  INTJ:"建筑师", INTP:"逻辑学家", ENTJ:"指挥官", ENTP:"辩论家",
+  INFJ:"提倡者", INFP:"调停者", ENFJ:"主人公", ENFP:"竞选者",
+  ISTJ:"物流师", ISFJ:"守卫者", ESTJ:"总经理", ESFJ:"执政官",
+  ISTP:"鉴赏家", ISFP:"探险家", ESTP:"企业家", ESFP:"表演者"
+};
+
 const DIMS={
 EI:{p:"E",n:"I",t:"能量来源：外向 E / 内向 I",q:[
-["连续参加多场社交活动后，你通常：","仍觉得兴奋，想继续交流","需要独处一段时间来恢复精力",1],
-["在团队头脑风暴时，你的想法通常：","独处静思后更清晰","与人互动讨论中更容易冒出来",-1],
-["新项目启动时，你更倾向：","立即召集人讨论碰撞","先独自梳理思路再沟通",1],
-["周五临时聚会邀请，你第一反应：","先看自己是否想安静休息","有机会放松很期待",-1],
-["在陌生环境里，你通常：","主动介绍自己并开话题","先观察气氛再开口",1],
-["工作遇到卡点，你更自然：","自己先查资料梳理","直接找人边聊边理清",-1],
-["你更喜欢哪种会议：","多人自由发言碰撞","提前给材料安静表达",1],
-["长时间宅家后，你会：","觉得自在，不太需要社交","想约人出去走走聊聊",-1],
-["参加培训时，你更享受：","分组讨论和演练","独立练习和深度阅读",1],
-["电话响起时，你通常：","先看是谁必要再接","随手接起聊几句无妨",-1],
-["遇到有趣新鲜事，你会：","马上分享给身边人","先自己消化再决定告诉谁",1],
-["聚会中你更常在：","安静听，偶尔插话","话题中心，带动气氛",-1],
-["认识重要人物时，你倾向：","主动上前建立联系","通过熟人介绍或等机会",1],
-["独自工作一整天后，你通常：","充实平静不想社交","有点闷想找人聊",-1],
-["你的社交账号通常：","更新较勤乐于分享","很少更新更多浏览",1],
-["电梯遇到熟人，你更倾向：","点头微笑保持安静","自然聊几句近况",-1],
-["压力很大时，你更需要：","有人陪伴或倾诉","独处空间自己消化",1],
-["小组作业中，你通常：","承担独立模块少开会","主动协调推动讨论",-1],
-["去新城市旅行，你更愿意：","约伙伴一起热闹探索","独自或极少数人慢游",1],
-["别人评价你更可能说：","安静有深度不轻易外露","热情健谈容易破冰",-1],
-["突然空出周末，你更想：","约朋友吃饭看展","留给自己看书运动休息",1],
-["群聊里，你通常是：","潜水看消息很少发言","积极参与甚至发起话题",-1],
-["面对陌生人较多的酒会：","觉得可拓展圈子较放松","觉得耗能想找角落待着",1],
-["做重要决定前，你更倾向：","独自反复权衡不急说","找人聊聊在交流中理清",-1],
-["你更喜欢的休息方式：","和喜欢的人聊天散步","一个人听音乐阅读发呆",1],
-["新加入社群或公司：","先观察规则和氛围","很快主动融入认识人",-1],
-["讲述自己经历时：","口头表达边说边补充","写成文字或先整理好",1],
-["几天没和人深入交流：","感觉挺好不缺什么","有些空落想找人聊",-1],
-["课堂或会议被提问：","愿意直接回应参与互动","更愿私下整理好再提交",1],
-["你更偏好工作环境：","安静独立可深度专注","开放互动随时能交流",-1],
-["认识新朋友对你来说：","通常兴奋有能量","需要心理准备和消耗",1],
-["面对冲突或误会：","先自己冷静想清楚","直接找对方当面聊开",-1],
-["团队完成阶段目标后：","一起庆祝热闹聚一聚","安静收尾自己复盘",1],
-["你更常被哪种状态吸引：","独处自由与沉浸感","人群碰撞与新鲜感",-1],
-["需要公开表达观点时：","越说越顺享受反馈","更希望提前写好稿子",1],
-["周末安排更接近：","看当天心情可能宅一天","提前约好至少一项社交",-1],
-["与同事熟悉起来速度：","较快主动打招呼聊天","较慢需要时间观察",1],
-["你更喜欢沟通方式：","文字消息方便思考留白","电话或当面互动直接",-1],
-["聚会结束后，你通常：","意犹未尽还想续摊","松一口气终于可独处",1],
-["遇到求助的事情，你首先：","自己尝试尽量不麻烦人","直接开口问身边人",-1],
-["更容易被哪种活动吸引：","多人协作气氛热烈","小范围或独立深度项目",1],
-["在陌生群里发言前：","反复斟酌可能不发","想到就说不太纠结",-1],
-["你的能量更多来自：","与人连接外部刺激","独处反思内在整理",1],
-["朋友聚会冷场时：","顺其自然等别人破冰","主动找话题活跃气氛",-1],
-["你更愿意参加：","大型讲座社交局峰会","一对一深聊或小型小组",1],
-["工作一整天后你更想：","安静回家不被打扰","约人吃饭放松一下",-1],
-["你通常更容易记住：","一起经历热闹场景的人","独自阅读思考的内容",1],
-["被临时拉去不熟悉聚会：","略感抗拒能推就推","觉得可以看看去了再说",-1],
-["总体而言你更认同：","外向互动中更容易获得能量","安静独处中更容易恢复思考",1],
-["长期投入研究或创作时：","关闭干扰独自沉浸","定期与人讨论借反馈推进",-1]
+["周五晚临时收到聚会邀请，你更可能：","有点想去，见见人挺开心","更想留在家安静恢复",1],
+["新团队第一次开会，你通常：","主动破冰，先认识几个人","先观察气氛，等别人开口",1],
+["连续几天高强度社交后，你最想要：","继续约人，状态还热着","独处充电，谁也别找我",-1],
+["工作卡壳时，你更自然：","找同事边聊边理清","自己先查资料捋逻辑",1],
+["走廊遇到不太熟的同事：","自然寒暄几句","点头微笑就走",1],
+["你更喜欢哪种头脑风暴：","多人现场碰撞","自己先深想再给方案",1],
+["朋友说心情不好，你更倾向：","直接约出来当面聊","发消息陪他整理",1],
+["到一个陌生环境，你通常：","主动认识周围人","先观察谁比较安全",1],
+["空闲周末你更常：","约朋友出门看展吃饭","宅家看书运动充电",-1],
+["需要公开表达时，你通常：","现场互动越说越顺","提前写好稿子更安心",1],
+["同学或同事评价你更可能是：","热络健谈，容易熟","安静慢热，熟了才放开",1],
+["面对陌生人多的社交局：","能聊得开，拓展圈子","耗能，想找熟人角落",1],
+["有开心的事，你第一反应：","马上分享给身边人","先自己回味或告诉少数人",1],
+["群聊里你更像：","接话、发起话题","潜水看消息",1],
+["连续独处几天后，你会：","有点空，想找人说话","很舒服，不太需要社交",-1],
+["更喜欢的协作方式是：","随时碰头讨论","各自独立做完再同步",-1]
 ]},
 SN:{p:"S",n:"N",t:"信息获取：实感 S / 直觉 N",q:[
-["学习新流程时，你倾向先：","按步骤演练具体操作","理解底层原理和框架",1],
-["听别人介绍方案，你更容易抓：","具体数据事实细节","核心概念隐含假设",-1],
-["面对复杂问题，你通常先：","找成熟经验和案例","建新模型或抽象解释",1],
-["描述旅行时，你更擅长：","还原路线见闻细节","提炼氛围感受意义",-1],
-["你更信任哪种信息：","亲眼所见可验证事实","综合线索后的直觉",1],
-["规划新项目时你更看重：","现有功能稳定落地","未来可能创新场景",-1],
-["阅读专业材料时：","记定义步骤数据案例","先抓框架观点意图",1],
-["面对模糊任务说明：","先要求明确标准交付","先揣摩方向边做边校准",-1],
-["你更喜欢的表达：","具体清楚有例子","凝练类比留想象空间",1],
-["日常工作中你更关注：","今天要完成的具体事","未来半年趋势变化",-1],
-["看电影或画，你首先注意：","画面内容情节细节","隐喻主题象征意义",1],
-["你更享受哪类问题：","有明确答案和标准解法","开放需要多角度联想",-1],
-["做计划时你更习惯：","列具体清单和时间节点","先画大方向可能性地图",1],
-["面对新工具你通常：","先摸清每个功能怎么用","先想还能拓展什么用途",-1],
-["你更常被评价为：","务实细致靠谱","有想法有洞察有创意",1],
-["与人沟通你更关注：","对方说的事实和需求","话语背后的意图潜台词",-1],
-["记忆路线环境时你更依赖：","地标店铺具体标志物","方向感整体空间关系",1],
-["面对规则你通常：","先按既有规则执行","先看逻辑必要时变通",-1],
-["你更喜欢的老师或领导：","讲清步骤给明确示范","启发思考给宏观视野",1],
-["你更常想的问题是：","这件事具体怎么做","它为什么存在还能变成什么",-1],
-["做决策你更倾向依据：","过往经验和现实数据","趋势判断和直觉推演",1],
-["整理资料你更习惯：","分类标注保存原始细节","提炼框架寻找关联规律",-1],
-["你更关注产品的：","做工参数耐用实际体验","理念设计未来潜力",1],
-["听讲座你更能记住：","案例数据操作技巧","核心观点思想启发",-1],
-["面对突发实际问题：","先按稳妥已知方法处理","先想有没有非常规解法",1],
-["你更愿意研究：","一个领域深度细节","多个领域交叉联系",-1],
-["描述一个人时你更常说：","他做过什么具体特点","他给人什么感觉像什么类型",1],
-["对于未来你更常：","根据现在安排下一步","先构想理想图景再倒推",-1],
-["你更擅长：","执行核对落地","构思创新破局",1],
-["读说明或合同时：","逐条看具体条款细节","先看整体结构和意图",-1],
-["你更喜欢哪种任务：","目标清晰标准明确","方向开放允许探索",1],
-["朋友描述事情，你更易问：","具体发生了什么","这背后说明了什么",-1],
-["你更相信哪种进步：","一步步把基础做扎实","抓关键机会实现跃迁",1],
-["在团队里你常扮演：","落实细节保证质量","提出新方向打破惯性",-1],
-["你更偏好内容：","真实案例实操指南","理论模型思想实验",1],
-["面对不熟悉事物：","找相似经验来类比","猜测可能带来什么新变化",-1],
-["你的时间感更接近：","关注当下正在发生","经常想到未来几步",1],
-["会议中你更常提出：","具体执行细节和风险","整体思路和长期价值",-1],
-["你更容易注意到：","现场不一致的细节错误","不同信息隐藏的联系",1],
-["如果两个方案都可行：","选已验证风险低的","选新颖潜力大的",-1],
-["你更习惯怎么记忆：","反复练习形成步骤","理解逻辑建概念网络",1],
-["当别人说很有意义，你会：","追问具体体现怎么验证","想它能延伸到什么图景",-1],
-["你更看重工作的：","稳定性可预期实际产出","创新性想象空间长期影响",1],
-["看到新事物第一反应：","它是什么怎么运作","它意味着什么还能衍生什么",-1],
-["你更常见思维：","由具体到一般重证据","由概念到概念重联想",1],
-["你更喜欢的旅行：","查清路线景点实用信息","留白探索感受当地气质",-1],
-["面对争论你更常用：","举事实摆数据讲例子","打比方讲逻辑谈原理",1],
-["你更愿把时间花在：","把眼前事情做到位","探索还没成形的新可能",-1],
-["总体而言你更依赖：","感官经验与具体信息","直觉联想与抽象模式",1],
-["评价创意时首先看：","是否可落地有路径","是否有突破性开新空间",-1]
+["学新软件，你先：","看教程按步骤操作","先乱点探索整体结构",1],
+["听人讲方案，你先抓：","数据、案例、执行细节","概念、方向、未来可能",1],
+["描述一次旅行，你更擅长：","路线见闻等具体细节","氛围感受和联想",1],
+["做计划时，你更依赖：","现实时间表和资源","愿景图景和可能性",1],
+["看新闻文章，你更关注：","事实经过和责任","背后趋势和含义",1],
+["面对模糊需求，你会：","先问清标准和交付","先猜意图做个原型",1],
+["你更信任哪种判断：","经验验证过的","直觉和灵感闪现",1],
+["整理资料你更习惯：","分类存档保留细节","提炼框架找关联",1],
+["朋友说很迷茫，你先：","问具体发生了什么","聊他真正想要什么",1],
+["评价新点子，你先看：","能不能落地","有没有新意",1],
+["读说明书，你通常：","逐条看步骤","先看原理或图示",1],
+["旅行你更喜欢：","攻略明确按计划走","留白随性走到哪算哪",1],
+["会议里你更常提：","执行细节和风险","长期方向和价值",1],
+["你更容易记住：","具体人名和细节","整体氛围和印象",1],
+["面对重复工作，你更：","按成熟流程做好","找新方法改造",1],
+["别人说这很有意义，你会：","问具体怎么验证","想它能延伸到什么",1]
 ]},
 TF:{p:"T",n:"F",t:"决策方式：思考 T / 情感 F",q:[
-["伙伴方案不合格，你会先：","指出具体问题和差距","考虑对方投入委婉表达",1],
-["处理团队冲突你更优先：","厘清事实责任和规则","修复关系照顾情绪",-1],
-["做重要决定你更依赖：","逻辑分析和利弊权衡","价值观和对他人影响",1],
-["朋友抱怨工作，你第一反应：","帮他分析问题出在哪","先表达理解陪他消化",-1],
-["评价制度是否合理先看：","清晰公平可执行","有人情味照顾特殊处境",1],
-["争论中你更在意：","谁的观点更经得起推敲","会不会伤害彼此关系",-1],
-["面对不守规则的人：","按规则处理不开例外","先了解情况再决定通融",1],
-["给负面反馈你更自然：","直接具体对事不对人","先肯定再选合适措辞",-1],
-["你更讨厌哪种行为：","不讲逻辑双重标准","冷漠刻薄不顾感受",1],
-["团队取舍时你更担心：","决策不理性效率低","有人被牺牲关系受损",-1],
-["面对求助你通常先：","判断问题本身怎么解决","关注对方需要什么支持",1],
-["你更愿被评价为：","客观公正有原则","温暖体贴好相处",-1],
-["管理者最重要能力：","判断准确赏罚分明","凝聚人心关怀成员",1],
-["看到不公平事件首先：","分析责任和制度漏洞","对被伤害者强烈共情",-1],
-["你更擅长：","发现逻辑漏洞优化流程","察觉情绪变化协调关系",1],
-["做选择你更怕：","因情绪化判断失误","因太理性伤害感情",-1],
-["讨论方案你常先：","挑出风险和漏洞","发现亮点和可行性",1],
-["别人向你倾诉你更常：","很快进入解决模式","先确认对方情绪被理解",-1],
-["你对公平的理解更接近：","同一标准一视同仁","根据处境差别对待",1],
-["亲密关系分歧你更看重：","说清楚达成共识","先维护情感连接",-1],
-["评价一个人你先看：","能力和做事是否靠谱","人品和是否善良体贴",1],
-["会议上你更可能：","直接指出数据逻辑问题","先照顾面子再补充",-1],
-["你更习惯的沟通：","简洁准确直奔主题","温和有铺垫顾及感受",1],
-["规则与个体需求冲突：","规则优先确保秩序","特殊优先体现人性化",-1],
-["你更容易被什么说服：","严密证据和推理","真诚态度和故事",1],
-["面对失败你更常：","复盘原因调整方法","安慰自己和他人修复状态",-1],
-["资源分配你更看重：","投入产出和效率","公平感和对弱者照顾",1],
-["你更不喜欢被说：","太冷血不近人情","太感性原则不清",-1],
-["做计划你先考虑：","可行性成本和风险","对相关人的影响接受度",1],
-["面对陌生人不幸：","理性判断是否值得帮","本能产生同情想帮忙",-1],
-["你更喜欢团队文化：","直接坦诚结果导向","互相支持氛围融洽",1],
-["发生失误你更先：","追查流程和原因","安抚当事人情绪",-1],
-["你更相信：","好制度比好人可靠","好关系比制度重要",1],
-["表达不同意见你更常：","明确说出反对理由","尽量委婉或私下沟通",-1],
-["你更常因为什么生气：","愚蠢低效不守规则","自私冷漠伤害他人",1],
-["谈判中你更关注：","条件利益和底线","关系信任和长期感受",-1],
-["你更愿承担：","得罪人但正确的决定","妥协一点但大家接受",1],
-["朋友做你不认同的事：","直接指出问题","尊重选择只必要时提醒",-1],
-["你更擅长评估：","方案是否严密可行","方案是否让人舒服",1],
-["压力决策你更依赖：","冷静抽离按标准判断","价值排序问内心安心",-1],
-["你更认同：","对事不对人","做事先做人",1],
-["看新闻你首先关注：","事实链条和责任归属","当事人处境和情感",-1],
-["你更希望领导：","标准明确反馈直接","理解下属鼓励支持",1],
-["别人和你意见不同：","判断谁更有道理","理解他为什么这么想",-1],
-["你更看重决策的：","一致性和可复制性","关怀性和具体情境",1],
-["面对告别或分离：","理性接受继续前行","情绪波动需时间消化",-1],
-["原则和人情之间：","先守原则再谈人情","先顾人情再找原则空间",1],
-["你更愿被人依赖为：","解决问题的人","倾听和陪伴的人",-1],
-["总体而言你判断更依赖：","逻辑原则客观标准","价值共情关系和谐",1],
-["必须二选一你更保护：","真相和规则严肃性","人的尊严和情感连接",-1]
+["团队决策冲突时，你先：","厘清标准和利弊","照顾关系和感受",1],
+["朋友工作受挫，你先：","分析问题出在哪","安慰陪伴",1],
+["给同伴提意见，你更：","直接指出问题","委婉铺垫再讲",1],
+["规则遇到特殊情况：","按规则处理","看人情通融",1],
+["看电影或故事，你更被：","结构逻辑吸引","人物情感打动",1],
+["冲突之后，你更想：","厘清谁对谁错","先修复关系",1],
+["你更受不了：","冷漠无情","混乱低效",-1],
+["争论时你更在意：","事实和道理","对方感受",1],
+["选工作，你更看重：","挑战和回报","意义和氛围",1],
+["发生失误，你先：","追流程原因","安抚情绪",1],
+["评价管理者，你更看：","公平高效","关怀凝聚",1],
+["朋友做你不认同的事：","直接说","尊重少管",1],
+["资源有限，你更优先：","效率最大化","照顾弱势",1],
+["谈判沟通中，你更关注：","底线和条件","长期关系",1],
+["重要决定，你更常问自己：","是否合理","是否安心",1],
+["对事不对人 / 先处理情绪，你更倾向：","对事不对人","先处理情绪",1]
 ]},
 JP:{p:"J",n:"P",t:"生活节奏：判断 J / 知觉 P",q:[
-["接到新任务你通常：","先列计划排节点","先动手边做边调整",1],
-["出门旅行前你更倾向：","提前订好并排行程","只定大方向保留随机",-1],
-["面对多个选项你通常：","尽快拍板减少不确定","尽量保留等更多信息",1],
-["你的桌面或文件通常：","分类清晰有固定位置","随手放常用在手边",-1],
-["计划被临时改变：","不太舒服想重新掌控","很快适应甚至觉得新意",1],
-["临近截止日期你通常：","提前完成留时间检查","靠最后期限压力冲刺",-1],
-["做事情你更喜欢：","先明确目标和标准","先探索过程边做边发现",1],
-["你更讨厌哪种状态：","混乱无序没有安排","一成不变被计划绑死",-1],
-["面对长期项目你通常：","分阶段设里程碑跟踪","保持大方向灵活推进",1],
-["你的日常节奏更接近：","固定规律按计划走","看心情和状态变化",-1],
-["购物前你通常：","列好清单再买","边逛边决定",1],
-["面对未完成事项：","心里惦记想尽快清掉","先放着等有感觉再做",-1],
-["你更享受哪种感觉：","安排妥当有序推进","随时可变自由探索",1],
-["有空档时间你通常：","提前安排学习或任务","随性决定做什么",-1],
-["团队合作你更偏好：","明确分工时间表清晰","灵活补位边做边调整",1],
-["对于规则流程你通常：","按既定流程执行保稳定","看情况绕过或优化",-1],
-["做决定你更怕：","拖延不决错过时机","过早决定失去可能",1],
-["你更习惯的表达：","事情定下来再告诉人","先说出来边聊边改",-1],
-["面对复杂任务你先：","拆解步骤排优先级","先做眼前最想做的",1],
-["你的假期通常：","提前规划每天做什么","当天醒来再决定",-1],
-["你更喜欢会议风格：","议程明确按时结束","自由讨论允许发散",1],
-["做项目你更享受：","收尾交付的确定感","开头探索的新鲜感",-1],
-["你更认同：","先完成再完美","边做边改不急定稿",1],
-["面对临时邀约你通常：","看是否打乱原计划","有兴趣就加入",-1],
-["你更习惯把目标：","写下来设截止时间","记脑里灵活追踪",1],
-["多个机会同时出现：","尽快比较锁定一个","先都留着看看发展",-1],
-["你更擅长：","统筹安排推进进度","随机应变处理突发",1],
-["对不确定性的态度：","不太喜欢希望降低","觉得有趣保留开放",-1],
-["学习新技能你通常：","制定计划并打卡","按兴趣跳跃随性推进",1],
-["你更喜欢空间：","整齐分区明确","有弹性可随时调整",-1],
-["对于承诺你通常：","答应就按计划兑现","尽量保留调整空间",1],
-["你更常因什么压力：","事情悬而未决没结论","被安排太满没自由",-1],
-["处理多任务你通常：","排顺序一项项推进","同时开几个随状态切",1],
-["面对开放问题你更愿：","尽快形成结论","多停留保留多种答案",-1],
-["你更看重计划的：","可执行性和时间节点","弹性和应变空间",1],
-["朋友临时改约：","有点不爽但重新安排","觉得正常正好做别的",-1],
-["你更习惯：","提前准备避免慌乱","临场发挥靠应变",1],
-["你的备忘录或清单：","经常更新分类清楚","很少用想起来才记",-1],
-["完成任务后你通常：","马上复盘进入下一项","先放松等状态来了",1],
-["你更愿意：","先锁定方向再优化","先广泛尝试再聚焦",-1],
-["面对截止日期通常：","倒排时间提前完成","临近再集中冲刺",1],
-["你更讨厌：","临时变卦反复无常","死板僵化没有变通",-1],
-["人际或工作中你更喜欢：","关系有边界安排有预期","关系随性安排有弹性",1],
-["面对新选择你通常：","对比后尽快决定","先体验再说不急着定",-1],
-["你更相信：","好计划能减少风险","好机会常来自计划外",1],
-["一天结束时更满足于：","按计划完成清单","做了让自己投入的事",-1],
-["你更习惯把物品任务：","归位收尾闭环","先放一放回头再说",1],
-["计划被打断你通常：","需要一点时间调整","顺势切换不太受影响",-1],
-["总体而言你更喜欢：","有计划有结构的生活","灵活开放随遇而安",1],
-["如果二选一你更愿：","提前把路径规划清楚","保留随时转弯的自由",-1]
+["接到新任务，你先：","排计划分节点","先动手边做边改",1],
+["旅行前你更：","订好行程住宿","只定大方向",1],
+["面对多个选项，你更：","尽快拍板","保留选择再等等",1],
+["房间或桌面更接近：","分区固定","随手可用",1],
+["临近截止日期，你通常：","提前完成留检查","最后阶段冲刺",1],
+["计划被打乱，你更：","不舒服想重排","顺势调整",1],
+["购物前你通常：","列清单","逛到喜欢",1],
+["长期项目你更：","设里程碑推进","保持灵活推进",1],
+["周末更接近：","提前安排","当天决定",1],
+["做决定你更怕：","拖延错过","过早锁死",1],
+["更喜欢哪种会议：","议程明确按时结束","自由发散讨论",1],
+["对规则流程：","照章执行","看情况优化",1],
+["未完成的事会让你：","一直惦记","放着等状态",1],
+["面对开放问题你更：","尽快形成结论","保留多种答案",1],
+["日常节奏更接近：","固定规律","看心情变化",1],
+["你更相信：","计划能减少风险","机会常在计划外",1]
 ]}
 };
 
 const TYPES={
-INTJ:["战略建筑师","重系统与长期布局，偏好独立深度思考，擅长把复杂信息抽象成清晰路径。","理性、前瞻、标准高、执行力强","容易显得冷峻，对他人情绪需求回应偏慢","战略规划、架构设计、研究分析、产品系统、长期项目管理","重视精神同频与边界感，需要直接而可信赖的沟通","刻意练习表达认可与情感反馈"],
-INTP:["逻辑分析者","好奇心驱动，喜欢拆解原理和建立模型，对开放问题有持久探索欲。","抽象力强、客观、灵活、敢于质疑","容易停留在分析层，落地和收尾动力不足","研发、算法、理论研究、咨询分析、系统设计","需要思想空间，不喜欢被控制","给想法设截止时间，用小步验证代替推演"],
-ENTJ:["果断指挥官","目标感强，擅长组织资源、快速决策并推动团队拿到结果。","决断、统筹、效率高、敢于承担","推进过快时容易忽视他人感受","经营管理、项目总控、商业拓展、投资决策","直接坦诚，重视共同成长","放慢判断，多问一句对方感受"],
-ENTP:["创新辩论家","点子多、反应快，喜欢挑战既有框架，在碰撞中寻找新可能。","创意、机敏、说服力强、适应变化","兴趣转移快，执行和持续跟进可能不足","创新业务、市场策略、产品策划、咨询、创业","需要新鲜感和高质量交流","挑少而关键的方向深耕"],
-INFJ:["洞察提倡者","内敛但信念感强，善于洞察动机与长期意义，希望做有温度且正确的事。","洞察深、有原则、共情强、长线视角","容易理想化、过度内耗","心理咨询、教育、内容策划、公益、人力资源","渴望深度信任，重视价值观契合","降低救世式责任感，及时表达边界"],
-INFP:["价值理想者","以内在价值为坐标，敏感细腻，富有想象力，希望工作与生活有意义。","真诚、共情、创造力强、忠于价值","容易回避冲突，现实执行偏弱","写作设计、心理助人、教育、艺术创作","重情感真实和精神共鸣","把理想拆成可执行小步骤"],
-ENFJ:["感染引导者","人际敏感度高，善于激励和整合团队，关注他人成长与共同愿景。","感染力强、组织沟通、共情与推动并重","容易过度照顾别人而透支自己","教育培训、团队管理、品牌公关、人力资源","主动经营关系，重视反馈和被需要感","练习拒绝与自我照顾"],
-ENFP:["热情探索者","对人和新可能充满兴趣，表达鲜活，擅长连接点子和激发氛围。","热情、创意、共情、适应快、鼓舞人","容易多线并行却难收口","市场内容、产品创新、活动策划、培训、创业","需要情感浓度与自由度","建立稳定的收尾机制"],
-ISTJ:["可靠执行者","重视事实、秩序和责任，做事稳扎稳打，承诺感强。","细致、可靠、守规则、执行稳定","面对突发和模糊变化容易紧绷","财务审计、运营管理、工程实施、法务合规","忠诚实际，用行动表达关心","给变化留缓冲，多表达认可"],
-ISFJ:["温暖守护者","体贴细心，记得他人需求，愿意在背后维持秩序与照顾氛围。","耐心、细致、负责、共情力强","容易委屈自己成全别人","医疗护理、教育行政、客户服务、人事财务","照顾周到、重长期稳定","练习直接说不，把付出变成可见沟通"],
-ESTJ:["秩序管理者","务实果断，擅长建立规则、分配任务并确保事情按标准完成。","组织力强、负责、高效、结果导向","容易显得强势刻板","运营管理、项目执行、生产制造、销售管理","重承诺和实际问题解决","在坚持标准前先了解背景"],
-ESFJ:["人际协调者","热心周全，重视关系和谐与群体归属，擅长组织照顾与协作。","亲和、组织、会照顾人、执行细致","容易过度在意评价，回避冲突","教育、客户关系、行政人事、社区服务","投入度高，需要被回应和肯定","把自我需求放到台面上"],
-ISTP:["冷静实践者","冷静务实，喜欢动手拆解问题，在真实情境中快速找到可行解法。","冷静、动手强、灵活、临场解决问题","不爱解释感受，长期规划偏弱","工程技术、运维排障、机械制造、数据分析","需要空间和实际相处","重要关系中主动说明想法"],
-ISFP:["温和体验者","安静随和，审美和感受力强，重视当下真实体验与个人自由。","细腻、包容、审美好、体验感强","容易回避冲突，长期目标不够外显","设计艺术、摄影、手作、医疗辅助、用户体验","温和重感受，需要尊重边界","提前表达底线，给兴趣建立结构"],
-ESTP:["行动破局者","反应快、敢行动，擅长在变化和压力中抓机会、解决眼前问题。","行动力强、机敏、谈判应变、不怕挑战","容易追求即时刺激，长期耐心不足","销售拓展、市场公关、创业、应急管理、体育竞技","直接有活力，喜欢一起做事","做决定前加一步长期后果检查"],
-ESFP:["热情体验者","开朗鲜活，感染力强，重视当下体验和人与人的真实连接。","热情、表现力强、适应快、擅长活跃氛围","容易逃避枯燥规划和深层冲突","演艺传播、活动主持、销售服务、教育培训","需要陪伴与新鲜感","给重要目标设简单可执行的节奏"]
+INTJ:["战略建筑师","重系统与长期布局，独立深度思考，擅长把复杂信息变成清晰路径。","理性前瞻、标准高、执行力强","容易显得冷峻，情绪回应偏慢","战略规划、架构设计、研究分析、产品系统","重视精神同频与边界感","多表达认可，别把高标准当默认"],
+INTP:["逻辑分析者","好奇心强，喜欢拆解原理和建模，对开放问题有持久探索欲。","抽象力强、客观、灵活、敢质疑","容易停在分析层，落地收尾弱","研发、算法、研究、咨询分析、系统设计","需要思想空间，不喜欢被控制","给想法设截止时间，小步验证"],
+ENTJ:["果断指挥官","目标感强，擅长组织资源、快速决策并推动团队拿结果。","决断、统筹、效率高、敢承担","推进过快容易忽略他人感受","经营管理、项目总控、商业拓展、投资决策","直接坦诚，重视共同成长","放慢判断，多问对方感受"],
+ENTP:["创新辩论家","点子多反应快，喜欢挑战框架，在碰撞中找新可能。","创意、机敏、说服力强、适应变化","兴趣转移快，持续跟进不足","创新业务、市场策略、产品策划、咨询创业","需要新鲜感和高质量交流","挑少而关键的方向深耕"],
+INFJ:["洞察提倡者","内敛但信念感强，善于洞察动机和长期意义。","洞察深、有原则、共情强、长线视角","容易理想化、过度内耗","心理咨询、教育、内容策划、公益、人力","渴望深度信任，重视价值观契合","降低救世感，及时表达边界"],
+INFP:["价值理想者","以内在价值为坐标，敏感细腻，富有想象力。","真诚、共情、创造力强、忠于价值","容易回避冲突，现实执行偏弱","写作设计、心理助人、教育、艺术创作","重情感真实和精神共鸣","把理想拆成可执行小步骤"],
+ENFJ:["感染引导者","人际敏感度高，善于激励和整合团队。","感染力强、组织沟通、共情推动并重","容易过度照顾别人透支自己","教育培训、团队管理、品牌公关、人力","主动经营关系，重视反馈","练习拒绝与自我照顾"],
+ENFP:["热情探索者","对人和新可能充满兴趣，表达鲜活，擅长连接点子。","热情、创意、共情、适应快、鼓舞人","容易多线并行难收口","市场内容、产品创新、活动策划、培训创业","需要情感浓度与自由度","建立收尾机制，别只凭情绪决定"],
+ISTJ:["可靠执行者","重视事实、秩序和责任，做事稳扎稳打。","细致、可靠、守规则、执行稳定","面对突发模糊变化容易紧绷","财务审计、运营管理、工程实施、法务合规","忠诚实际，用行动表达关心","给变化留缓冲，多表达认可"],
+ISFJ:["温暖守护者","体贴细心，记得他人需求，愿意在背后照顾氛围。","耐心、细致、负责、共情力强","容易委屈自己成全别人","医疗护理、教育行政、客户服务、人事财务","照顾周到、重长期稳定","练习直接说不，别默默承担"],
+ESTJ:["秩序管理者","务实果断，擅长建立规则、分配任务并确保完成。","组织力强、负责、高效、结果导向","容易显得强势刻板","运营管理、项目执行、生产制造、销售管理","重承诺和实际问题解决","坚持标准前先了解背景"],
+ESFJ:["人际协调者","热心周全，重视关系和谐与群体归属。","亲和、组织、会照顾人、执行细致","容易过度在意评价，回避冲突","教育、客户关系、行政人事、社区服务","投入度高，需要被回应和肯定","把自我需求放到台面上"],
+ISTP:["冷静实践者","冷静务实，喜欢动手拆解问题，在真实情境中找解法。","冷静、动手强、灵活、临场解决问题","不爱解释感受，长期规划偏弱","工程技术、运维排障、机械制造、数据分析","需要空间和实际相处","重要关系中主动说明想法"],
+ISFP:["温和体验者","安静随和，审美和感受力强，重视当下体验与自由。","细腻、包容、审美好、体验感强","容易回避冲突，长期目标不够外显","设计艺术、摄影、手作、医疗辅助、用户体验","温和重感受，需要尊重边界","提前表达底线，给兴趣建立结构"],
+ESTP:["行动破局者","反应快敢行动，擅长在变化和压力中抓机会。","行动力强、机敏、谈判应变、不怕挑战","容易追求即时刺激，长期耐心不足","销售拓展、市场公关、创业、应急管理、体育竞技","直接有活力，喜欢一起做事","做决定前加一步长期后果检查"],
+ESFP:["热情体验者","开朗鲜活，感染力强，重视当下体验和真实连接。","热情、表现力强、适应快、擅长活跃氛围","容易逃避枯燥规划和深层冲突","演艺传播、活动主持、销售服务、教育培训","需要陪伴与新鲜感","给重要目标设简单可执行的节奏"]
 };
 
 const Q=[];
 ["EI","SN","TF","JP"].forEach(d=>DIMS[d].q.forEach(x=>Q.push({d:d,q:x[0],a:x[1],b:x[2],p:x[3]})));
-const TOTAL=Q.length;
-const KEY="MBTI200_V4";
-let cur=0,ans=Array(TOTAL).fill(null),timer=null,nick="",resObj=null,friend=null;
+const TOTAL=Q.length,KEY="MBTI64_IMG_V7";
+let cur=0,ans=Array(TOTAL).fill(null),timer=null,nick="",friend=null;
+let sharedMascotImg=null;
 
 const $=id=>document.getElementById(id);
 const qv=$("qv"),rv=$("rv"),bar=$("bar"),fn=$("fn"),mask=$("mask"),toastEl=$("toast");
 const scaleItems=Array.from(document.querySelectorAll(".si"));
 
-function toast(m){toastEl.textContent=m;toastEl.classList.add("show");setTimeout(()=>toastEl.classList.remove("show"),2000)}
+function toast(m){toastEl.textContent=m;toastEl.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>toastEl.classList.remove("show"),2000)}
 
-function pal(t){
-  if(t.includes("NT"))return{c:"#7c3aed",d:"#4c1d95",l:"#ede9fe",bg:"#f3e8ff",h:"#312e81",acc:"crown"};
-  if(t.includes("NF"))return{c:"#16a34a",d:"#166534",l:"#dcfce7",bg:"#f0fdf4",h:"#78350f",acc:"heart"};
-  if(t.includes("SJ"))return{c:"#0284c7",d:"#075985",l:"#e0f2fe",bg:"#f0f9ff",h:"#374151",acc:"clip"};
-  return{c:"#ea580c",d:"#9a3412",l:"#ffedd5",bg:"#fff7ed",h:"#292524",acc:"star"};
+function loadMascotImage(){
+ if(sharedMascotImg)return Promise.resolve(sharedMascotImg);
+ return new Promise(resolve=>{
+  const im=new Image();
+  im.onload=()=>{sharedMascotImg=im;resolve(im)};
+  im.onerror=()=>resolve(null);
+  im.src=MASCOT_IMG;
+ });
 }
 
-function mascot(t,w,h){
-  w=w||190;h=h||208;
-  const p=pal(t),E=t[0]==="E",N=t[1]==="N",T=t[2]==="T",J=t[3]==="J";
-  let prop="",top="",hair="";
-  if(p.acc==="crown"){top=`<path d="M98 46 L108 62 L120 42 L132 62 L142 46 L137 72 L103 72 Z" fill="#fbbf24" stroke="#d97706" stroke-width="3"/>`;prop=`<rect x="172" y="174" width="36" height="44" rx="6" fill="#fff" stroke="${p.d}" stroke-width="3" transform="rotate(10 190 196)"/><path d="M180 186 h20 M180 195 h16 M180 204 h18" stroke="#60a5fa" stroke-width="3"/>`}
-  if(p.acc==="heart"){top=`<path d="M166 90 c8 -10 22 -2 16 8 -4 7 -16 14 -16 14 s-12 -7 -16 -14 c-6 -10 8 -18 16 -8z" fill="#f43f5e"/>`;prop=`<path d="M46 180 Q64 170 82 180 L82 214 Q64 204 46 214 Z" fill="#fff" stroke="${p.d}" stroke-width="3"/><path d="M82 180 Q100 170 118 180 L118 214 Q100 204 82 214 Z" fill="#fff" stroke="${p.d}" stroke-width="3"/>`}
-  if(p.acc==="clip"){prop=`<rect x="16" y="172" width="40" height="48" rx="5" fill="#fff" stroke="${p.d}" stroke-width="3"/><rect x="26" y="166" width="20" height="10" rx="4" fill="${p.c}" stroke="${p.d}" stroke-width="2"/><path d="M25 188 h22 M25 198 h22 M25 208 h14" stroke="#64748b" stroke-width="3"/>`}
-  if(p.acc==="star"){top=`<path d="M66 82 Q120 62 174 82" stroke="#ef4444" stroke-width="9" fill="none" stroke-linecap="round"/>`;prop=`<rect x="172" y="188" width="58" height="12" rx="6" fill="#f97316" stroke="#9a3412" stroke-width="3" transform="rotate(-18 200 194)"/><circle cx="180" cy="206" r="6" fill="#334155"/><circle cx="218" cy="192" r="6" fill="#334155"/>`}
-  hair=`<path d="M68 102 Q66 58 120 52 Q174 58 172 102 Q154 82 120 80 Q86 82 68 102Z" fill="${p.h}"/>`;
-  const eyeL=E?`<circle cx="101" cy="118" r="6" fill="#1f2937"/>`:`<path d="M95 118 Q101 112 107 118" stroke="#1f2937" stroke-width="4" fill="none"/>`;
-  const eyeR=T?`<circle cx="139" cy="118" r="6" fill="#1f2937"/>`:`<path d="M133 118 Q139 112 145 118" stroke="#1f2937" stroke-width="4" fill="none"/>`;
-  const mouth=N?`<path d="M112 140 Q120 148 128 140" stroke="#7c2d12" stroke-width="4" fill="none"/>`:`<path d="M108 138 Q120 156 132 138" stroke="#7c2d12" stroke-width="4" fill="none"/>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="${w}" height="${h}">
-  <circle cx="120" cy="128" r="106" fill="${p.bg}"/><circle cx="120" cy="128" r="96" fill="none" stroke="${p.l}" stroke-width="6" stroke-dasharray="8 10"/>
-  <ellipse cx="120" cy="228" rx="58" ry="11" fill="rgba(15,23,42,.1)"/>
-  <path d="M76 214 Q78 156 120 148 Q162 156 164 214 Z" fill="${p.c}"/>
-  <path d="M98 154 L120 178 L142 154 L134 146 L120 160 L106 146 Z" fill="${p.l}"/>
-  <rect x="96" y="208" width="16" height="20" rx="8" fill="${p.d}"/><rect x="128" y="208" width="16" height="20" rx="8" fill="${p.d}"/>
-  <circle cx="70" cy="122" r="10" fill="#ffe4c8"/><circle cx="170" cy="122" r="10" fill="#ffe4c8"/>
-  <ellipse cx="120" cy="118" rx="52" ry="49" fill="#ffe4c8"/>
-  <ellipse cx="88" cy="136" rx="10" ry="6" fill="#fda4af" opacity=".55"/><ellipse cx="152" cy="136" rx="10" ry="6" fill="#fda4af" opacity=".55"/>
-  ${hair}${top}
-  <path d="M82 180 Q60 188 64 204" stroke="${p.c}" stroke-width="16" stroke-linecap="round" fill="none"/>
-  <path d="M158 180 Q180 188 176 204" stroke="${p.c}" stroke-width="16" stroke-linecap="round" fill="none"/>
-  <circle cx="62" cy="206" r="9" fill="#ffe4c8"/><circle cx="178" cy="206" r="9" fill="#ffe4c8"/>
-  ${prop}${eyeL}${eyeR}${mouth}
-  <rect x="92" y="232" width="56" height="22" rx="11" fill="${p.c}"/>
-  <text x="120" y="247" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="Arial">${t}</text>
-  </svg>`;
+/* 裁剪盒：这张图宽高比约 900:1024，每格只取上方 77% */
+function mascotHTML(t,w){
+ const h=Math.round(w*0.88);
+ const pos=GRID[t]||[0,0];
+ const r=pos[0],c=pos[1];
+ return `<div class="mascot-box" style="width:${w}px;height:${h}px">
+   <img src="${MASCOT_IMG}" alt="${t}" style="transform:translate(-${c*25}%,-${r*25}%)">
+ </div>`;
 }
+
+/* 兜底SVG */
+function pal(t){if(t.includes("NT"))return{c:"#7c3aed",d:"#4c1d95",l:"#ede9fe",bg:"#f3e8ff",h:"#312e81"};if(t.includes("NF"))return{c:"#16a34a",d:"#166534",l:"#dcfce7",bg:"#f0fdf4",h:"#78350f"};if(t.includes("SJ"))return{c:"#0284c7",d:"#075985",l:"#e0f2fe",bg:"#f0f9ff",h:"#374151"};return{c:"#ea580c",d:"#9a3412",l:"#ffedd5",bg:"#fff7ed",h:"#292524"}}
+function fallbackSVG(t,w,h){const p=pal(t);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="${w}" height="${h}"><circle cx="120" cy="128" r="106" fill="${p.bg}"/><ellipse cx="120" cy="118" rx="52" ry="49" fill="#ffe4c8"/><path d="M68 102 Q66 58 120 52 Q174 58 172 102 Q154 82 120 80 Q86 82 68 102Z" fill="${p.h}"/><circle cx="101" cy="118" r="6" fill="#1f2937"/><circle cx="139" cy="118" r="6" fill="#1f2937"/><path d="M108 138 Q120 150 132 138" stroke="#7c2d12" stroke-width="4" fill="none"/><path d="M76 214 Q78 156 120 148 Q162 156 164 214 Z" fill="${p.c}"/><text x="120" y="247" text-anchor="middle" fill="${p.c}" font-size="22" font-weight="700" font-family="Arial">${t}</text></svg>`}
+
+async function drawMascotCanvas(ctx,t,dx,dy,dw,dh){
+ const img=await loadMascotImage();
+ if(img&&img.width&&img.height){
+  const pos=GRID[t]||[0,0],r=pos[0],c=pos[1];
+  const colW=img.width/4,rowH=img.height/4;
+  const cropH=rowH*CROP_RATIO;
+  const sx=c*colW,sy=r*rowH;
+  const scale=Math.min(dw/colW,dh/cropH);
+  const outW=colW*scale,outH=cropH*scale;
+  const ox=dx+(dw-outW)/2,oy=dy+(dh-outH)/2;
+  ctx.drawImage(img,sx,sy,colW,cropH,ox,oy,outW,outH);
+  return;
+ }
+ const svg="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(fallbackSVG(t,dw,dh));
+ const im=await imgLoad(svg);
+ ctx.drawImage(im,dx,dy,dw,dh);
+}
+function imgLoad(src){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src})}
 
 function save(){
-  try{
-    const n=$("nick")?$("nick").value.trim().slice(0,12):nick;
-    if(n)nick=n;
-    localStorage.setItem(KEY,JSON.stringify({a:ans,c:cur,done:ans.every(v=>v!==null),n:nick,ts:Date.now()}));
-  }catch(e){}
+ try{
+  const n=$("nick")?$("nick").value.trim().slice(0,12):nick;
+  if(n)nick=n;
+  localStorage.setItem(KEY,JSON.stringify({a:ans,c:cur,done:ans.every(v=>v!==null),n:nick,ts:Date.now()}));
+ }catch(e){}
 }
-
 function calc(){
-  const m={EI:0,SN:0,TF:0,JP:0},ta={1:2,2:1,3:0,4:-1,5:-2};
-  Q.forEach((q,i)=>{
-    if(ans[i]==null)return;
-    const s=ta[ans[i]];
-    m[q.d]+=q.p===1?s:-s;
-  });
-  const r={};
-  ["EI","SN","TF","JP"].forEach(d=>{
-    const pct=Math.round((m[d]+100)/200*100),neg=100-pct,diff=Math.abs(pct-50);
-    let st="接近中立";
-    if(diff>=30)st="非常明显";else if(diff>=15)st="比较明显";else if(diff>=5)st="轻微倾向";
-    const ch=pct>=50?DIMS[d].p:DIMS[d].n;
-    r[d]={pl:DIMS[d].p,nl:DIMS[d].n,pp:pct,np:neg,ch:ch,st:st,t:DIMS[d].t};
-  });
-  return r;
+ const m={EI:0,SN:0,TF:0,JP:0},ta={1:2,2:1,3:0,4:-1,5:-2};
+ Q.forEach((q,i)=>{if(ans[i]==null)return;const s=ta[ans[i]];m[q.d]+=q.p===1?s:-s});
+ const r={};
+ ["EI","SN","TF","JP"].forEach(d=>{
+  const max=DIMS[d].q.length*2;
+  const pct=Math.round(((m[d]+max)/(2*max))*100),neg=100-pct,diff=Math.abs(pct-50);
+  let st="接近中立";
+  if(diff>=30)st="非常明显";else if(diff>=15)st="比较明显";else if(diff>=5)st="轻微倾向";else st="临界/双倾向";
+  r[d]={pl:DIMS[d].p,nl:DIMS[d].n,pp:pct,np:neg,ch:pct>=50?DIMS[d].p:DIMS[d].n,st:st,t:DIMS[d].t};
+ });
+ return r;
 }
-
 function duo(a,b){
-  const x=a.split(""),y=b.split("");let same=0;x.forEach((c,i)=>{if(c===y[i])same++});
-  let sc=84,tag="互补搭档";
-  if(same===4){sc=96;tag="同频双生"}else if(same===3){sc=91;tag="高度同频"}else if(same===2){sc=87;tag="互补搭档"}else if(same===1){sc=83;tag="反差吸引"}else{sc=85;tag="镜像互补"}
-  const tips=[];
-  if(x[0]===y[0])tips.push(x[0]==="E"?"都喜欢互动，一起玩容易热场，也要留安静空间。":"都偏安静，相处省电，需要时记得主动约出门。");else tips.push("一个偏E一个偏I：外向方破冰，内向方负责深度。");
-  if(x[1]===y[1])tips.push(x[1]==="S"?"都重实际细节，偶尔一起做点天马行空的事。":"都爱想象，记得把想法落成具体行动。");else tips.push("一个偏S一个偏N：一个看细节一个看可能，分工比说服有效。");
-  if(x[2]===y[2])tips.push(x[2]==="T"?"都讲逻辑效率高，别忘了照顾情绪。":"都很在意感受，重要决定时也要讲清事实。");else tips.push("一个偏T一个偏F：一个理性拆解，一个情感温度，互补不互怼。");
-  if(x[3]===y[3])tips.push(x[3]==="J"?"都爱计划做事靠谱，别把行程排太满。":"都随性灵活，重要事情定个提醒。");else tips.push("一个偏J一个偏P：提前说好底线和弹性空间最舒服。");
-  return{sc:sc,tag:tag,adv:tips.join(" ")};
+ const x=a.split(""),y=b.split("");let same=0;x.forEach((c,i)=>{if(c===y[i])same++});
+ let sc=84,tag="互补搭档";
+ if(same===4){sc=96;tag="同频双生"}else if(same===3){sc=91;tag="高度同频"}else if(same===2){sc=87;tag="互补搭档"}else if(same===1){sc=83;tag="反差吸引"}else{sc=85;tag="镜像互补"}
+ const tips=[];
+ if(x[0]===y[0])tips.push(x[0]==="E"?"都喜欢互动，一起玩容易热场，也要留安静空间。":"都偏安静，相处省电，需要时记得主动约出门。");else tips.push("一个偏E一个偏I：外向方破冰，内向方负责深度。");
+ if(x[1]===y[1])tips.push(x[1]==="S"?"都重实际细节，偶尔一起做点天马行空的事。":"都爱想象，记得把想法落成具体行动。");else tips.push("一个偏S一个偏N：一个看细节一个看可能，分工比说服有效。");
+ if(x[2]===y[2])tips.push(x[2]==="T"?"都讲逻辑效率高，别忘了照顾情绪。":"都很在意感受，重要决定时也要讲清事实。");else tips.push("一个偏T一个偏F：一个理性拆解，一个情感温度，互补不互怼。");
+ if(x[3]===y[3])tips.push(x[3]==="J"?"都爱计划做事靠谱，别把行程排太满。":"都随性灵活，重要事情定个提醒。");else tips.push("一个偏J一个偏P：提前说好底线和弹性空间最舒服。");
+ return{sc:sc,tag:tag,adv:tips.join(" ")};
 }
 
 function renderQ(){
-  clearTimeout(timer);
-  const it=Q[cur];
-  $("qt").textContent=(cur+1)+". "+it.q;
-  $("oa").textContent=it.a;$("ob").textContent=it.b;
-  scaleItems.forEach(el=>el.classList.toggle("on",ans[cur]===Number(el.dataset.v)));
-  const done=ans.filter(v=>v!==null).length;
-  $("pl").textContent=`第 ${cur+1} / ${TOTAL} 题`;
-  $("pr").textContent=`已答 ${done} / ${TOTAL}`;
-  $("bf").style.width=(done/TOTAL*100)+"%";
-  $("prev").disabled=cur===0;
-  if(ans[cur]!==null){
-    $("next").style.display="block";
-    $("next").textContent=cur===TOTAL-1?"提交看结果":"下一题（保留原选项）";
-    $("bh").style.display="none";
-  }else{
-    $("next").style.display="none";
-    $("bh").style.display="block";
-    $("bh").textContent="点选后自动下一题";
-  }
+ clearTimeout(timer);
+ const it=Q[cur];
+ $("qt").textContent=(cur+1)+". "+it.q;
+ $("oa").textContent=it.a;$("ob").textContent=it.b;
+ scaleItems.forEach(el=>el.classList.toggle("on",ans[cur]===Number(el.dataset.v)));
+ const done=ans.filter(v=>v!==null).length;
+ $("pl").textContent=`第 ${cur+1} / ${TOTAL} 题`;
+ $("pr").textContent=`已答 ${done} / ${TOTAL}`;
+ $("bf").style.width=(done/TOTAL*100)+"%";
+ $("prev").disabled=cur===0;
+ if(ans[cur]!==null){
+  $("next").style.display="block";
+  $("next").textContent=cur===TOTAL-1?"提交看结果":"下一题（保留原选项）";
+  $("bh").style.display="none";
+ }else{
+  $("next").style.display="none";
+  $("bh").style.display="block";
+  $("bh").textContent="点选后自动下一题";
+ }
 }
-
 function choose(v){
-  clearTimeout(timer);
-  ans[cur]=v;save();
-  scaleItems.forEach(el=>el.classList.toggle("on",Number(el.dataset.v)===v));
-  timer=setTimeout(()=>{
-    if(cur<TOTAL-1){cur++;save();renderQ();window.scrollTo({top:0,behavior:"smooth"})}
-    else save(),showRes();
-  },140);
+ clearTimeout(timer);
+ ans[cur]=v;save();
+ scaleItems.forEach(el=>el.classList.toggle("on",Number(el.dataset.v)===v));
+ timer=setTimeout(()=>{
+  if(cur<TOTAL-1){cur++;save();renderQ();window.scrollTo({top:0,behavior:"smooth"})}
+  else save(),showRes();
+ },140);
 }
 scaleItems.forEach(el=>el.addEventListener("click",()=>choose(Number(el.dataset.v))));
 $("prev").onclick=()=>{clearTimeout(timer);if(cur>0){cur--;save();renderQ();window.scrollTo({top:0,behavior:"smooth"})}};
 $("next").onclick=()=>{clearTimeout(timer);if(ans[cur]==null)return;if(cur<TOTAL-1){cur++;save();renderQ();window.scrollTo({top:0,behavior:"smooth"})}else showRes()};
 
 function showRes(fromSave){
-  clearTimeout(timer);
-  const d=calc(),t=d.EI.ch+d.SN.ch+d.TF.ch+d.JP.ch,p=TYPES[t];
-  resObj={t:t,d:d};
-  const cards=["EI","SN","TF","JP"].map(k=>{
-    const x=d[k];
-    return `<div class="dc"><div class="dh"><span>${x.t}</span><span class="ds">${x.pp===50?"完全中立":x.st+"（"+x.ch+"）"}</span></div>
-    <div class="db"><div class="dp" style="width:${x.pp}%"></div><div class="dn" style="width:${x.np}%"></div></div>
-    <div class="dpt"><span>${x.pl} ${x.pp}%</span><span>${x.np}% ${x.nl}</span></div></div>`;
-  }).join("");
+ clearTimeout(timer);
+ const d=calc(),t=d.EI.ch+d.SN.ch+d.TF.ch+d.JP.ch,p=TYPES[t];
+ const cards=["EI","SN","TF","JP"].map(k=>{
+  const x=d[k];
+  return `<div class="dc"><div class="dh"><span>${x.t}</span><span class="ds">${x.pp===50?"完全中立":x.st+"（"+x.ch+"）"}</span></div><div class="db"><div class="dp" style="width:${x.pp}%"></div><div class="dn" style="width:${x.np}%"></div></div><div class="dpt"><span>${x.pl} ${x.pp}%</span><span>${x.np}% ${x.nl}</span></div></div>`;
+ }).join("");
 
-  let duoHtml="";
-  if(friend){
-    const u=duo(t,friend.type);
-    duoHtml=`<div class="duo"><h3>🤝 你和 ${friend.name} 的双人对比</h3>
-    <div class="dpair">
-      <div class="dperson">${mascot(t,112,122)}<div class="dtype">${t}</div><div class="dname">你 · ${p[0]}</div></div>
-      <div class="dvs">VS</div>
-      <div class="dperson">${mascot(friend.type,112,122)}<div class="dtype">${friend.type}</div><div class="dname">${friend.name} · ${TYPES[friend.type][0]}</div></div>
-    </div>
-    <div class="dscore">${u.tag} · 合拍指数 ${u.sc}%</div>
-    <div class="dadv">${u.adv}</div>
-    <div class="sgrid" style="margin-top:10px"><button class="btn bg2 full" id="duoPoster">生成双人小人海报</button></div></div>`;
-  }
+ let duoHtml="";
+ if(friend){
+  const u=duo(t,friend.type);
+  duoHtml=`<div class="duo"><h3>🤝 你和 ${friend.name} 的双人对比</h3><div class="dpair"><div class="dperson">${mascotHTML(t,108)}<div class="dtype">${t}</div><div class="dname">你 · ${NICKNAME[t]}</div></div><div class="dvs">VS</div><div class="dperson">${mascotHTML(friend.type,108)}<div class="dtype">${friend.type}</div><div class="dname">${friend.name} · ${NICKNAME[friend.type]}</div></div></div><div class="dscore">${u.tag} · 合拍指数 ${u.sc}%</div><div class="dadv">${u.adv}</div><div class="sgrid" style="margin-top:10px"><button class="btn bg2 full" id="duoPoster">生成双人小人海报</button></div></div>`;
+ }
 
-  rv.innerHTML=`<h2>你的四字母测试结果</h2>
-  <div class="ms">${mascot(t,190,208)}</div>
-  <div class="tb">${t}</div><div class="tn">${p[0]}</div>
-  <div class="rn">50%:50% 属于中立边界，按默认首位显示。</div>
-  ${cards}
-  <div class="pbox"><h3>性格倾向解析</h3>
-  <p><span class="k">核心特征：</span>${p[1]}</p>
-  <p><span class="k">偏好优势：</span>${p[2]}</p>
-  <p><span class="k">潜在盲点：</span>${p[3]}</p>
-  <p><span class="k">职业/学习适配：</span>${p[4]}</p>
-  <p><span class="k">关系与沟通：</span>${p[5]}</p>
-  <p><span class="k">成长建议：</span>${p[6]}</p></div>
-  ${duoHtml}
-  <div class="scard"><h3>🎉 分享给朋友一起玩</h3>
-  <div class="sdesc">填昵称后可复制邀请链接或下载海报。朋友打开链接测完会自动双人对比。</div>
-  <div class="nick"><input id="nick" placeholder="你的昵称（可选）" maxlength="12" value="${nick}"></div>
-  <div class="sgrid">
-    <button class="btn bn" id="copyLink">复制邀请链接</button>
-    <button class="btn bl" id="copyText">复制分享文案</button>
-    <button class="btn bg2" id="dlPoster">下载结果海报</button>
-    <button class="btn bl" id="dlMascot">单独保存小人</button>
-  </div>
-  <div class="shint">请发给朋友纯网页链接；同一浏览器打开会自动恢复上次结果。</div></div>
-  <div class="ract"><button class="btn bl" id="restart">重新测试</button></div>`;
+ rv.innerHTML=`<h2>你的四字母测试结果</h2><div class="ms">${mascotHTML(t,170)}</div><div class="tb">${t}</div><div class="tn">${NICKNAME[t]} · ${p[0]}</div><div class="rn">临界/50%:50% 表示该维度双倾向明显，四字母按默认首位显示。</div>${cards}<div class="pbox"><h3>性格倾向解析</h3><p><span class="k">核心特征：</span>${p[1]}</p><p><span class="k">偏好优势：</span>${p[2]}</p><p><span class="k">潜在盲点：</span>${p[3]}</p><p><span class="k">职业/学习适配：</span>${p[4]}</p><p><span class="k">关系与沟通：</span>${p[5]}</p><p><span class="k">成长建议：</span>${p[6]}</p></div>${duoHtml}<div class="scard"><h3>🎉 分享给朋友一起玩</h3><div class="sdesc">填昵称后可复制邀请链接或下载海报。朋友打开链接测完会自动双人对比。</div><div class="nick"><input id="nick" placeholder="你的昵称（可选）" maxlength="12" value="${nick}"></div><div class="sgrid"><button class="btn bn" id="copyLink">复制邀请链接</button><button class="btn bl" id="copyText">复制分享文案</button><button class="btn bg2" id="dlPoster">下载结果海报</button><button class="btn bl" id="dlMascot">单独保存小人</button></div><div class="shint">微信可能拦截 github.io：发海报最稳，或让朋友长按链接复制到手机浏览器打开。</div></div><div class="ract"><button class="btn bl" id="restart">重新测试</button></div>`;
 
-  qv.style.display="none";bar.style.display="none";fn.style.display="none";
-  rv.classList.add("show");window.scrollTo({top:0,behavior:"smooth"});
+ qv.style.display="none";bar.style.display="none";fn.style.display="none";
+ rv.classList.add("show");window.scrollTo({top:0,behavior:"smooth"});
 
-  $("nick").addEventListener("input",()=>{nick=$("nick").value.trim().slice(0,12);save()});
-  $("copyLink").onclick=async()=>{
-    const n=$("nick").value.trim()||"朋友";
-    const u=new URL(location.href);u.hash="";u.searchParams.set("friend",t);u.searchParams.set("name",n);
-    const ok=await copy(u.toString());toast(ok?"邀请链接已复制":"复制失败请手动复制");
-  };
-  $("copyText").onclick=async()=>{
-    const n=$("nick").value.trim()||"我";
-    const txt=`${n} 测完200题MBTI：${t}「${p[0]}」！来测测你的，测完一起对比小人：${location.origin+location.pathname}`;
-    const ok=await copy(txt);toast(ok?"分享文案已复制":"复制失败");
-  };
-  $("dlPoster").onclick=async()=>{toast("正在生成海报…");try{openPoster(await makePoster(t,d,$("nick").value.trim()),`MBTI-${t}-海报.png`)}catch(e){toast("生成失败")}};
-  $("dlMascot").onclick=()=>{const u="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(mascot(t,360,390));openPoster(u,`MBTI小人-${t}.png`)};
-  const dp=$("duoPoster");if(dp)dp.onclick=async()=>{toast("正在生成双人海报…");try{openPoster(await makeDuo(t,friend.type,$("nick").value.trim()||"我",friend.name),`双人对比-${t}-${friend.type}.png`)}catch(e){toast("生成失败")}};
-  $("restart").onclick=()=>{if(!confirm("确定重新开始？上次结果会清空。"))return;reset()};
-  save();
-  if(fromSave)toast("已恢复上次测试结果");
+ $("nick").addEventListener("input",()=>{nick=$("nick").value.trim().slice(0,12);save()});
+ $("copyLink").onclick=async()=>{
+  const n=$("nick").value.trim()||"朋友";
+  const u=new URL(location.href);u.hash="";u.searchParams.set("friend",t);u.searchParams.set("name",n);
+  const ok=await copy(u.toString());toast(ok?"邀请链接已复制":"复制失败请手动复制");
+ };
+ $("copyText").onclick=async()=>{
+  const n=$("nick").value.trim()||"我";
+  const txt=`${n} 测完64题MBTI：${t}「${NICKNAME[t]}」！来测测你的，测完一起对比小人：${location.origin+location.pathname}`;
+  const ok=await copy(txt);toast(ok?"分享文案已复制":"复制失败");
+ };
+ $("dlPoster").onclick=async()=>{toast("正在生成海报…");try{openPoster(await makePoster(t,d,$("nick").value.trim()),`MBTI-${t}-海报.png`)}catch(e){toast("生成失败")}};
+ $("dlMascot").onclick=async()=>{try{openPoster(await makeMascotPoster(t),`MBTI小人-${t}.png`)}catch(e){toast("生成失败")}};
+ const dp=$("duoPoster");if(dp)dp.onclick=async()=>{toast("正在生成双人海报…");try{openPoster(await makeDuo(t,friend.type,$("nick").value.trim()||"我",friend.name),`双人对比-${t}-${friend.type}.png`)}catch(e){toast("生成失败")}};
+ $("restart").onclick=()=>{if(!confirm("确定重新开始？上次结果会清空。"))return;reset()};
+ save();if(fromSave)toast("已恢复上次测试结果");
 }
 
 function reset(){
-  try{localStorage.removeItem(KEY)}catch(e){}
-  ans=Array(TOTAL).fill(null);cur=0;resObj=null;
-  rv.classList.remove("show");rv.innerHTML="";
-  qv.style.display="block";bar.style.display="flex";fn.style.display="block";
-  renderQ();window.scrollTo({top:0,behavior:"smooth"});
+ try{localStorage.removeItem(KEY)}catch(e){}
+ ans=Array(TOTAL).fill(null);cur=0;
+ rv.classList.remove("show");rv.innerHTML="";
+ qv.style.display="block";bar.style.display="flex";fn.style.display="block";
+ renderQ();window.scrollTo({top:0,behavior:"smooth"});
 }
-
 function copy(t){
-  if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true).catch(()=>fb(t));
-  return Promise.resolve(fb(t));
+ if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true).catch(()=>fb(t));
+ return Promise.resolve(fb(t));
 }
 function fb(t){const x=document.createElement("textarea");x.value=t;x.style.position="fixed";x.style.left="-9999px";document.body.appendChild(x);x.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}document.body.removeChild(x);return ok}
-
-function openPoster(u,name){
-  $("mimg").src=u;$("mdl").href=u;$("mdl").download=name||"MBTI.png";
-  $("mtitle").textContent="长按图片也可保存";
-  mask.classList.add("show");
-}
+function openPoster(u,name){$("mimg").src=u;$("mdl").href=u;$("mdl").download=name||"MBTI.png";$("mtitle").textContent="长按图片也可保存";mask.classList.add("show")}
 $("mclose").onclick=()=>mask.classList.remove("show");
 mask.onclick=e=>{if(e.target===mask)mask.classList.remove("show")};
 
-function img(src){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src})}
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function wrap(c,t,w){const a=[];let l="";for(const ch of t){if(c.measureText(l+ch).width>w&&l){a.push(l);l=ch}else l+=ch}if(l)a.push(l);return a}
 
-async function makePoster(t,d,n){
-  const W=750,H=1120,cv=document.createElement("canvas");cv.width=W;cv.height=H;
-  const c=cv.getContext("2d"),p=TYPES[t];
-  const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#f0f7ff");g.addColorStop(.55,"#f5f3ff");g.addColorStop(1,"#ecfdf5");
-  c.fillStyle=g;c.fillRect(0,0,W,H);
-  c.save();c.shadowColor="rgba(15,23,42,.12)";c.shadowBlur=28;c.shadowOffsetY=10;c.fillStyle="#fff";rr(c,40,36,W-80,H-72,34);c.fill();c.restore();
-  c.textAlign="center";c.fillStyle="#64748b";c.font="600 22px sans-serif";c.fillText("MBTI 200题专业人格测试 · 免费结果",W/2,92);
-  const mi=await img("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(mascot(t,280,300)));
-  c.drawImage(mi,W/2-140,108,280,300);
-  const gr=c.createLinearGradient(W/2-120,0,W/2+120,0);gr.addColorStop(0,"#0284c7");gr.addColorStop(1,"#7c3aed");
-  c.fillStyle=gr;c.font="800 80px sans-serif";c.fillText(t,W/2,480);
-  c.fillStyle="#1f2937";c.font="700 28px sans-serif";c.fillText(p[0]+(n?` · ${n}`:""),W/2,526);
-  c.fillStyle="#475569";c.font="400 21px sans-serif";wrap(c,p[1],W-190).slice(0,2).forEach((l,i)=>c.fillText(l,W/2,570+i*30));
-  let y=632;const nm={EI:["E","I"],SN:["S","N"],TF:["T","F"],JP:["J","P"]};
-  ["EI","SN","TF","JP"].forEach(k=>{
-    const x=d[k],L=96,BW=W-192;
-    c.textAlign="left";c.fillStyle="#334155";c.font="700 20px sans-serif";c.fillText(`${nm[k][0]} ${x.pp}%`,L,y);
-    c.textAlign="right";c.fillText(`${x.np}% ${nm[k][1]}`,L+BW,y);
-    rr(c,L,y+10,BW,14,7);c.fillStyle="#eef2f7";c.fill();
-    rr(c,L,y+10,Math.max(BW*x.pp/100,6),14,7);c.fillStyle="#0ea5e9";c.fill();
-    if(BW*(1-x.pp/100)>0){c.save();rr(c,L+BW*x.pp/100,y+10,Math.max(BW*(1-x.pp/100),6),14,7);c.fillStyle="#8b5cf6";c.fill();c.restore()}
-    y+=56;
-  });
-  rr(c,76,y+4,W-152,160,22);c.fillStyle="#f8fafc";c.fill();c.strokeStyle="#e2e8f0";c.lineWidth=2;c.stroke();
-  c.textAlign="left";c.fillStyle="#0f172a";c.font="700 20px sans-serif";c.fillText("偏好优势",100,y+36);
-  c.fillStyle="#334155";c.font="400 18px sans-serif";c.fillText(p[2].slice(0,26),100,y+64);
-  c.fillStyle="#0f172a";c.font="700 20px sans-serif";c.fillText("潜在盲点",100,y+104);
-  c.fillStyle="#334155";c.font="400 18px sans-serif";c.fillText(p[3].slice(0,26),100,y+132);
-  c.textAlign="center";c.fillStyle="#64748b";c.font="600 19px sans-serif";c.fillText("200题完整版 · 无解锁 · 分享朋友一起测",W/2,H-64);
-  return cv.toDataURL("image/png");
+async function makeMascotPoster(t){
+ const W=600,H=720,cv=document.createElement("canvas");cv.width=W;cv.height=H;
+ const c=cv.getContext("2d");
+ c.fillStyle="#fff";c.fillRect(0,0,W,H);
+ await drawMascotCanvas(c,t,30,30,W-60,H-130);
+ c.textAlign="center";c.fillStyle="#1f2937";c.font="800 46px sans-serif";c.fillText(`${t} · ${NICKNAME[t]}`,W/2,H-40);
+ return cv.toDataURL("image/png");
 }
 
+async function makePoster(t,d,n){
+ const W=750,H=1120,cv=document.createElement("canvas");cv.width=W;cv.height=H;
+ const c=cv.getContext("2d"),p=TYPES[t];
+ const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#f0f7ff");g.addColorStop(.55,"#f5f3ff");g.addColorStop(1,"#ecfdf5");
+ c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.save();c.shadowColor="rgba(15,23,42,.12)";c.shadowBlur=28;c.shadowOffsetY=10;c.fillStyle="#fff";rr(c,40,36,W-80,H-72,34);c.fill();c.restore();
+ c.textAlign="center";c.fillStyle="#64748b";c.font="600 22px sans-serif";c.fillText("MBTI 64题专业精简版 · 免费结果",W/2,92);
+ await drawMascotCanvas(c,t,W/2-135,104,270,240);
+ const gr=c.createLinearGradient(W/2-120,0,W/2+120,0);gr.addColorStop(0,"#0284c7");gr.addColorStop(1,"#7c3aed");
+ c.fillStyle=gr;c.font="800 76px sans-serif";c.fillText(t,W/2,438);
+ c.fillStyle="#1f2937";c.font="700 26px sans-serif";c.fillText(NICKNAME[t]+" · "+p[0]+(n?` · ${n}`:""),W/2,482);
+ c.fillStyle="#475569";c.font="400 20px sans-serif";wrap(c,p[1],W-190).slice(0,2).forEach((l,i)=>c.fillText(l,W/2,524+i*28));
+ let y=590;const nm={EI:["E","I"],SN:["S","N"],TF:["T","F"],JP:["J","P"]};
+ ["EI","SN","TF","JP"].forEach(k=>{
+  const x=d[k],L=96,BW=W-192;
+  c.textAlign="left";c.fillStyle="#334155";c.font="700 20px sans-serif";c.fillText(`${nm[k][0]} ${x.pp}%`,L,y);
+  c.textAlign="right";c.fillText(`${x.np}% ${nm[k][1]}`,L+BW,y);
+  rr(c,L,y+10,BW,14,7);c.fillStyle="#eef2f7";c.fill();
+  rr(c,L,y+10,Math.max(BW*x.pp/100,6),14,7);c.fillStyle="#0ea5e9";c.fill();
+  if(BW*(1-x.pp/100)>0){c.save();rr(c,L+BW*x.pp/100,y+10,Math.max(BW*(1-x.pp/100),6),14,7);c.fillStyle="#8b5cf6";c.fill();c.restore()}
+  y+=56;
+ });
+ rr(c,76,y+4,W-152,160,22);c.fillStyle="#f8fafc";c.fill();c.strokeStyle="#e2e8f0";c.lineWidth=2;c.stroke();
+ c.textAlign="left";c.fillStyle="#0f172a";c.font="700 20px sans-serif";c.fillText("偏好优势",100,y+36);
+ c.fillStyle="#334155";c.font="400 18px sans-serif";c.fillText(p[2].slice(0,26),100,y+64);
+ c.fillStyle="#0f172a";c.font="700 20px sans-serif";c.fillText("潜在盲点",100,y+104);
+ c.fillStyle="#334155";c.font="400 18px sans-serif";c.fillText(p[3].slice(0,26),100,y+132);
+ c.textAlign="center";c.fillStyle="#64748b";c.font="600 19px sans-serif";c.fillText("64题场景版 · 无解锁 · 分享朋友一起测",W/2,H-64);
+ return cv.toDataURL("image/png");
+}
 async function makeDuo(a,b,na,nb){
-  const W=750,H=1080,cv=document.createElement("canvas");cv.width=W;cv.height=H;
-  const c=cv.getContext("2d"),u=duo(a,b);
-  const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#eef2ff");g.addColorStop(.5,"#f5f3ff");g.addColorStop(1,"#ecfdf5");
-  c.fillStyle=g;c.fillRect(0,0,W,H);
-  c.save();c.shadowColor="rgba(15,23,42,.12)";c.shadowBlur=28;c.fillStyle="#fff";rr(c,40,36,W-80,H-72,34);c.fill();c.restore();
-  c.textAlign="center";c.fillStyle="#64748b";c.font="600 22px sans-serif";c.fillText("MBTI 双人小人对比 · 一起玩",W/2,92);
-  const ia=await img("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(mascot(a,240,260)));
-  const ib=await img("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(mascot(b,240,260)));
-  c.drawImage(ia,78,124,240,260);c.drawImage(ib,W-318,124,240,260);
-  c.beginPath();c.arc(W/2,252,42,0,Math.PI*2);c.fillStyle="#dcfce7";c.fill();
-  c.fillStyle="#15803d";c.font="800 28px sans-serif";c.fillText("VS",W/2,262);
-  c.fillStyle="#0ea5e9";c.font="800 46px sans-serif";c.fillText(a,198,416);
-  c.fillStyle="#7c3aed";c.fillText(b,W-198,416);
-  c.fillStyle="#334155";c.font="600 20px sans-serif";c.fillText(`${na} · ${TYPES[a][0]}`,198,448);c.fillText(`${nb} · ${TYPES[b][0]}`,W-198,448);
-  c.fillStyle="#15803d";c.font="800 36px sans-serif";c.fillText(`${u.tag} · ${u.sc}%`,W/2,516);
-  rr(c,76,554,W-152,390,24);c.fillStyle="#f0fdf4";c.fill();c.strokeStyle="#bbf7d0";c.lineWidth=3;c.stroke();
-  c.textAlign="left";c.fillStyle="#166534";c.font="700 24px sans-serif";c.fillText("相处与组队建议",108,600);
-  c.fillStyle="#334155";c.font="400 22px sans-serif";wrap(c,u.adv,W-224).forEach((l,i)=>c.fillText(l,108,644+i*34));
-  c.textAlign="center";c.fillStyle="#64748b";c.font="600 19px sans-serif";c.fillText("免费200题 · 小人仅供娱乐参考",W/2,H-64);
-  return cv.toDataURL("image/png");
+ const W=750,H=1080,cv=document.createElement("canvas");cv.width=W;cv.height=H;
+ const c=cv.getContext("2d"),u=duo(a,b);
+ const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,"#eef2ff");g.addColorStop(.5,"#f5f3ff");g.addColorStop(1,"#ecfdf5");
+ c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.save();c.shadowColor="rgba(15,23,42,.12)";c.shadowBlur=28;c.fillStyle="#fff";rr(c,40,36,W-80,H-72,34);c.fill();c.restore();
+ c.textAlign="center";c.fillStyle="#64748b";c.font="600 22px sans-serif";c.fillText("MBTI 双人小人对比 · 一起玩",W/2,92);
+ await drawMascotCanvas(c,a,78,118,235,215);
+ await drawMascotCanvas(c,b,W-313,118,235,215);
+ c.beginPath();c.arc(W/2,228,42,0,Math.PI*2);c.fillStyle="#dcfce7";c.fill();
+ c.fillStyle="#15803d";c.font="800 28px sans-serif";c.fillText("VS",W/2,238);
+ c.fillStyle="#0ea5e9";c.font="800 46px sans-serif";c.fillText(a,196,386);
+ c.fillStyle="#7c3aed";c.fillText(b,W-196,386);
+ c.fillStyle="#334155";c.font="600 20px sans-serif";c.fillText(`${na} · ${NICKNAME[a]}`,196,418);c.fillText(`${nb} · ${NICKNAME[b]}`,W-196,418);
+ c.fillStyle="#15803d";c.font="800 36px sans-serif";c.fillText(`${u.tag} · ${u.sc}%`,W/2,486);
+ rr(c,76,524,W-152,390,24);c.fillStyle="#f0fdf4";c.fill();c.strokeStyle="#bbf7d0";c.lineWidth=3;c.stroke();
+ c.textAlign="left";c.fillStyle="#166534";c.font="700 24px sans-serif";c.fillText("相处与组队建议",108,570);
+ c.fillStyle="#334155";c.font="400 22px sans-serif";wrap(c,u.adv,W-224).forEach((l,i)=>c.fillText(l,108,614+i*34));
+ c.textAlign="center";c.fillStyle="#64748b";c.font="600 19px sans-serif";c.fillText("64题精简版 · 小人图来自本地拼图",W/2,H-64);
+ return cv.toDataURL("image/png");
 }
 
 function initFriend(){
-  const u=new URL(location.href),ps=new URLSearchParams(u.search+location.hash.replace("#","&"));
-  const ft=(ps.get("friend")||"").toUpperCase(),fn2=(ps.get("name")||"朋友").slice(0,16);
-  if(TYPES[ft]){
-    friend={type:ft,name:fn2};
-    $("fname").textContent=fn2;$("ftype").textContent=ft;$("ftn").textContent=TYPES[ft][0];
-    $("fmini").innerHTML=mascot(ft,52,56);$("fb").classList.add("show");
-    $("fbStart").onclick=()=>window.scrollTo({top:220,behavior:"smooth"});
-    $("fbView").onclick=()=>openPoster("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(mascot(ft,240,260)),`MBTI-${ft}-${fn2}.png`);
-  }
+ const u=new URL(location.href),ps=new URLSearchParams(u.search+location.hash.replace("#","&"));
+ const ft=(ps.get("friend")||"").toUpperCase(),fn2=(ps.get("name")||"朋友").slice(0,16);
+ if(TYPES[ft]){
+  friend={type:ft,name:fn2};
+  $("fname").textContent=fn2;$("ftype").textContent=ft;$("ftn").textContent=TYPES[ft][0]+" · "+NICKNAME[ft];
+  $("fmini").innerHTML=mascotHTML(ft,54);
+  $("fb").classList.add("show");
+  $("fbStart").onclick=()=>window.scrollTo({top:220,behavior:"smooth"});
+  $("fbView").onclick=async()=>{try{openPoster(await makeMascotPoster(ft),`MBTI-${ft}-${fn2}.png`)}catch(e){toast("加载图片失败")}};
+ }
 }
-
 function boot(){
-  initFriend();
-  let s=null;try{s=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
-  if(s&&Array.isArray(s.a)&&s.a.length===TOTAL){
-    ans=s.a.map(v=>[1,2,3,4,5].includes(v)?v:null);
-    cur=Math.min(Math.max(Number(s.c)||0,0),TOTAL-1);
-    nick=s.n||"";
-    if(ans.every(v=>v!==null)){showRes(true);return}
-    renderQ();toast("已恢复上次测试进度");return;
-  }
-  renderQ();
+ initFriend();
+ loadMascotImage();
+ let s=null;try{s=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+ if(s&&Array.isArray(s.a)&&s.a.length===TOTAL){
+  ans=s.a.map(v=>[1,2,3,4,5].includes(v)?v:null);
+  cur=Math.min(Math.max(Number(s.c)||0,0),TOTAL-1);
+  nick=s.n||"";
+  if(ans.every(v=>v!==null)){showRes(true);return}
+  renderQ();toast("已恢复上次进度");return;
+ }
+ renderQ();
 }
 boot();
 </script>
